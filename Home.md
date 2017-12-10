@@ -62,10 +62,37 @@
                                              https://thingspeak.com/
 
 
-                              
+                                
                                    Instalação do ambiente de desenvolvimento 
 	
+
+               1°passo.
                                            Baixar software: ARDUÍNO.
 
- 
+                                         link para como fazer o download:
 
+               https://github.com/cristian-a-camargo/tutorial-esp8266-INICIANTE/blob/master/insta..png
+              
+
+                                          link aonde fazer o   download:
+
+            
+                                     https://www.arduino.cc/en/main/software
+                 
+                    
+                         link aonde fazer os ajustes para usar o ambiente de desenvolvimento:
+
+             https://github.com/cristian-a-camargo/tutorial-esp8266-INICIANTE/blob/master/forma.png
+
+
+            2°passo.
+
+
+          Na tela seguinte, digite o link abaixo no campo URLs adicionais de Gerenciadores de Placas:
+         
+          Link : http://arduino.esp8266.com/stable/package_esp8266com_index.json
+
+
+                              
+    link aonde fazer os ajustes para usar o ambiente de desenvolvimento:
+                    
