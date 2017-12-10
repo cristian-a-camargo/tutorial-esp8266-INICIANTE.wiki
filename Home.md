@@ -66,12 +66,12 @@
                                    Instalação do ambiente de desenvolvimento 
 	
 
-               1°passo.
-                                           Baixar software: ARDUÍNO.
+                 1°passo.
+                                              Baixar software: ARDUÍNO.
+        
+                                           link para como fazer o download:
 
-                                         link para como fazer o download:
-
-               https://github.com/cristian-a-camargo/tutorial-esp8266-INICIANTE/blob/master/insta..png
+                 https://github.com/cristian-a-camargo/tutorial-esp8266-INICIANTE/blob/master/insta..png
               
 
                                           link aonde fazer o   download:
@@ -82,25 +82,43 @@
                     
                          link aonde fazer os ajustes para usar o ambiente de desenvolvimento:
 
-             https://github.com/cristian-a-camargo/tutorial-esp8266-INICIANTE/blob/master/forma.png
+                      https://github.com/cristian-a-camargo/tutorial-esp8266-INICIANTE/blob/master/forma.png
 
 
-            2°passo.
+                2°passo.
 
 
-          Na tela seguinte, digite o link abaixo no campo URLs adicionais de Gerenciadores de Placas:
+                Na tela seguinte, digite o link abaixo no campo URLs adicionais de Gerenciadores de Placas:
          
-          Link : http://arduino.esp8266.com/stable/package_esp8266com_index.json
+                   http://arduino.esp8266.com/stable/package_esp8266com_index.json
 
 
                               
-          link aonde fazer os ajustes para usar o ambiente de desenvolvimento:
+              link aonde fazer os ajustes para usar o ambiente de desenvolvimento:
 
            
-          https://github.com/cristian-a-camargo/tutorial-esp8266-INICIANTE/blob/master/refe.png
+                   https://github.com/cristian-a-camargo/tutorial-esp8266-INICIANTE/blob/master/refe.png
 
-         3° passo .
+              3° passo .
          
-           Agora clique em Ferramentas -> Placa -> Gerenciador de Placas:
+                      Agora clique em Ferramentas -> Placa -> Gerenciador de Placas:
 
+                     link aonde fazer os ajustes para usar o ambiente de desenvolvimento 
+
+                   https://github.com/cristian-a-camargo/tutorial-esp8266-INICIANTE/blob/master/4.png
+
+
+                                     
+           
+                 Depois de baixado e instalado, e todos os ajustes feito para que possa ser                   
+                 desenvolvidos projetos no esp-8266.
+                 Começaremos com pequenos projetos com um grau de dificuldade pequeno para que                        
+                 possa ir aumentando o grau de dificuldade conforme vai avançando os projetos feitos.
+
+
+                O primeiro projeto desenvolvido será um projeto simples , fazer um led ligar pelo esp-8266 .
+
+                   código do programa: ligar LED.
+
+               [liga LED código](https://github.com/cristian-a-camargo/tutorial-esp8266-INICIANTE/blob/master/Ledligado.ino/Ledligado.ino.ino)
 
