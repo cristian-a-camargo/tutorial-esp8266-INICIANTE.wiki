@@ -120,5 +120,65 @@
 
                    código do programa: ligar LED.
 
+                                        Programa no esp-8266.(ligar led):
+  
                [liga LED código](https://github.com/cristian-a-camargo/tutorial-esp8266-INICIANTE/blob/master/Ledligado.ino/Ledligado.ino.ino)
+
+
+               No segundo projetos desenvolvidos, vai ser feito um acrescentamento no primeiro código,                  
+               para que invés de ligar 1 LED , ligar 2  leds.
+               Assim mostrando que um projeto de ter como base um  outro projeto com algumas modificações.
+
+
+                 código do programa: ligar 2 LED.
+             
+                                                 
+                                       2° programa no esp-8266.(ligar 2  LED)
+
+            https://github.com/cristian-a-camargo/tutorial-esp8266-INICIANTE/blob/master/Ledligado2.ino/Ledligado2.ino.ino
+
+
+               O grau de complexidade dos projetos vai aumentando, nesse projeto  os comandos para que   
+               um LED pisque com um tempos determinado, podendo ser escolhido ao desenvolvimento do projeto , 
+              nesse caso será de 2 segundos.
+
+
+                                       3°   programa no esp-8266 ( fazer 1 LED piscar ):
+
+             https://github.com/cristian-a-camargo/tutorial-esp8266-INICIANTE/blob/master/pista.led/pista.led.ino
+
+             
+              Usando novamente a lógica de fazer um programa mais complexos, acrescentando comando em um 
+              programa mais simples, agora o projeto agora vai fazer 2 leds piscar.      	
+                                           
+
+                               4°programa no esp-8266( fazer  2 leds piscar ):
+             
+               https://github.com/cristian-a-camargo/tutorial-esp8266-INICIANTE/blob/master/pista2led/pista2led.ino
+
+             Agora o projeto devolvido, é com outro tipo de função que o microcontrolador pode fazer. 
+             Uma função de comunicação entre o microcontrolador e um usuário.
+
+                             5°programa no ESP-8266 (comunicação com usuário );
+
+              https://github.com/cristian-a-camargo/tutorial-esp8266-INICIANTE/blob/master/lendo.serial/lendo.serial.ino
+
+          
+            O programa desenvolvido no projeto a seguir é um projeto que une os dois tipos de projetos 
+            desenvolvidos anteriormente.
+            Onde terá uma interação do usuário com o microcontrolador podendo ligar e desligar um led 
+            usando a tela serial apenas  digitando 1 ou 2 no teclado  .
+            Esse projeto tem um grau de dificuldade maior , mas não é muito difícil de ser fazer contando                
+           que tenha entendo os outros os outros  anteriores.
+
+
+                              
+                            6°programa no esp-8266 (usuário pode ligar e desligar o led   );
+
+
+                https://github.com/cristian-a-camargo/tutorial-esp8266-INICIANTE/blob/master/acender.led.serial/acender.led.serial.ino
+
+
+
+
 
