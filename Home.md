@@ -94,5 +94,13 @@
 
 
                               
-    link aonde fazer os ajustes para usar o ambiente de desenvolvimento:
-                    
+          link aonde fazer os ajustes para usar o ambiente de desenvolvimento:
+
+           
+          https://github.com/cristian-a-camargo/tutorial-esp8266-INICIANTE/blob/master/refe.png
+
+         3° passo .
+         
+           Agora clique em Ferramentas -> Placa -> Gerenciador de Placas:
+
+
