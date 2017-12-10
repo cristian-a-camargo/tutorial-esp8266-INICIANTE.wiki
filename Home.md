@@ -22,51 +22,50 @@
                                               
                                                    Internet das coisas No mundo 
  
-                     Hoje em dia a internet das coisas é muito mais que uma ideia, é uma realidade que está                
-                     aparecendo aos poucos no dia-a-dia, com lavadoras de roupas que podem ser controladas             
-                     pela internet via wi-fi de um aplicativo pelo celular, de um aplicativo que controla                    
-                     quanto sares-condicionados tiver, podendo controlar individualmente cada um deles,               
-                     televisões que acessam a internet via wi-fi.
+                   Hoje em dia a internet das coisas é muito mais que uma ideia, é uma realidade que está                
+                   aparecendo aos poucos no dia-a-dia, com lavadoras de roupas que podem ser controladas             
+                   pela internet via wi-fi de um aplicativo pelo celular, de um aplicativo que controla                    
+                   quanto sares-condicionados tiver, podendo controlar individualmente cada um deles,               
+                   televisões que acessam a internet via wi-fi.
 
 
-                    Smart TV – Uma televisão que se conecta a internet via wi-fi, sem depender de nenhum        
-                    equipamento terceiro, com aplicativos como Google, Netflix, youtube entre outras.
+                  Smart TV – Uma televisão que se conecta a internet via wi-fi, sem depender de nenhum        
+                  equipamento terceiro, com aplicativos como Google, Netflix, youtube entre outras.
 
 
-                   Lavadora e Secadora de roupas (LWS 15 Electrolux) - Uma lavadora que pode ser programada,           
-                   para lavar e secar sem alguém chegar perto, somente usando o celular e um aplicativo,
-                   tudo via wi-fi.
+                  Lavadora e Secadora de roupas (LWS 15 Electrolux) - Uma lavadora que pode ser programada,           
+                  para lavar e secar sem alguém chegar perto, somente usando o celular e um aplicativo,
+                  tudo via wi-fi.
 
 
                                       
-                                     acesse o link abaixo:Para sabe sobre internet das coisas.
+                                    acesse o link abaixo:Para sabe sobre internet das coisas.
 
 
-                                           https://pt.wikipedia.org/wiki/Internet_das_coisas
+                                        https://pt.wikipedia.org/wiki/Internet_das_coisas
 
                                       
 
-                                                        Thingspeak  
+                                                      Thingspeak  
 
 
-                        De acordo com seus desenvolvedores, "ThingSpeak é um aplicativo e API de Internet de 
-                        coisas (IoT) de código aberto para armazenar e recuperar dados de coisas usando o protocolo
-                        HTTP pela Internet ou através de uma Rede de Área Local. O ThingSpeak permite a criação de 
-                        aplicativos de registro de sensores, aplicativos de localização de rastreamento e uma rede 
-                        social de coisas com atualizações de status.
-                        Podendo ser usado com o ESP-8266 para diversos projetos de usando a internet como aliada.
+                De acordo com seus desenvolvedores, "ThingSpeak é um aplicativo e API de Internet de 
+                coisas (IoT) de código aberto para armazenar e recuperar dados de coisas usando o protocolo
+                HTTP pela Internet ou através de uma Rede de Área Local. O ThingSpeak permite a criação de 
+                aplicativos de registro de sensores, aplicativos de localização de rastreamento e uma rede 
+                social de coisas com atualizações de status.
+                Podendo ser usado com o ESP-8266 para diversos projetos de usando a internet como aliada.
 
 
-                                      acesse o link abaixo:Para sabe sobre Thingspeak  
+                                 acesse o link abaixo:Para sabe sobre Thingspeak  
 
-                                                 https://thingspeak.com/
+                                             https://thingspeak.com/
 
 
                               
-                                       Instalação do ambiente de desenvolvimento 
-
+                                   Instalação do ambiente de desenvolvimento 
 	
-                                                Baixar software: ARDUÍNO.
+                                           Baixar software: ARDUÍNO.
 
  
 
