@@ -42,8 +42,7 @@
                                     acesse o link abaixo:Para sabe sobre internet das coisas.
 
 
-                                        https://pt.wikipedia.org/wiki/Internet_das_coisas
-
+                                       [link]( https://pt.wikipedia.org/wiki/Internet_das_coisas)
                                       
 
                                                       Thingspeak  
