@@ -13,8 +13,7 @@
                                          
                                           acesse o link abaixo:Para sabe sobre o ESP-8266
   
-                                            https://www.embarcados.com.br/modulo-esp8266/
-
+                                      [link]( https://www.embarcados.com.br/modulo-esp8266/)
 
                                         ESP-8266 : pode ser usado para internet das coisas.
        
@@ -58,7 +57,7 @@
 
                                  acesse o link abaixo:Para sabe sobre Thingspeak  
 
-                                             https://thingspeak.com/
+                                             [link](https://thingspeak.com/)
 
 
                                 
